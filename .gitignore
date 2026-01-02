@@ -1,0 +1,22 @@
+# runtime outputs
+logs/*
+!logs/.gitkeep
+*.ndjson
+*.log
+*.db
+
+# build outputs
+bin/
+dist/
+*.out
+
+# secrets / creds
+.env
+*.env
+*service-account*.json
+*credential*.json
+*.pem
+*.key
+
+# misc
+.DS_Store
